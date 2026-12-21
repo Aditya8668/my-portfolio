@@ -1,0 +1,283 @@
+@font-face{font-family:Onest;src:url(/fonts/onest-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+html{scroll-padding-top:0}
+html:not(.light-theme) .portfolio,.portfolio{filter:none;overflow:clip;font-family:Onest,sans-serif;--lime:#dab87d}
+.portfolio button{cursor:pointer}
+.portfolio .portfolio-header{margin:0;padding:0 7.2vw;background:color-mix(in srgb,var(--surface) 85%,transparent);height:76px;border:0}
+.portfolio-header .header-nav :is(button,a){font-size:1.12vw}
+.portfolio-header .header-nav .header-socials{display:inline-flex;align-items:center;gap:8px;margin-left:3px}
+.portfolio-header .header-nav .header-social-link{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--hair);border-radius:50%;background:color-mix(in srgb,var(--surface) 70%,transparent);color:var(--caption);transition:color .2s,border-color .2s,background .2s,transform .2s}
+.portfolio-header .header-nav .header-social-link:hover{color:var(--ink);border-color:var(--ink);background:var(--surface);transform:translateY(-2px)}
+.portfolio-header .header-nav .linkedin-mark{display:grid;place-items:center;width:16px;height:16px;border-radius:2px;background:#0a66c2;color:#fff;font:bold 11px/1 Arial,sans-serif;letter-spacing:-.06em;opacity:1}
+.portfolio-header .header-time{border-radius:13px;background:transparent}
+.portfolio-header .header-time :is(span,b,small){font-size:12px}
+.portfolio .theme-rope{position:fixed;right:4.6vw;top:0;display:block;transform-origin:top;animation:swing 7s ease-in-out infinite}
+.portfolio .theme-rope.is-pulled{animation:pull .65s}
+@keyframes swing{50%{transform:rotate(-2deg)}}
+@keyframes pull{35%{transform:translateY(30px)}}
+.portfolio .theme-rope .rope-track{position:absolute;top:-45px;left:11px;width:5px;background:repeating-linear-gradient(140deg,#988567,#f2e9d7 2px,#ad9979 3px);box-shadow:5px 2px 5px #0003}
+.rope-track i{display:none}
+.portfolio .theme-rope .rope-handle{position:absolute;inset:auto auto 0 1px;height:39px;border-radius:55% 55% 45% 45% / 70% 70% 30% 30%;background:linear-gradient(80deg,#30180c,#965b34 28%,#432212 67%,#75452c);box-shadow:5px 8px 6px #0004}
+.portfolio .intro-section{margin:0;padding:76px 7.2vw 0;min-height:100svh;border-radius:0 0 28px 28px;background:radial-gradient(ellipse at 25% 100%,#b79c9526,transparent 65%),var(--surface)}
+.portfolio .intro-main{padding:0;grid-template-columns:56% 44%}
+.portfolio .intro-heading{padding-bottom:30px}
+.portfolio .intro-heading .eyebrow{font:400 12px Onest;color:inherit}
+.portfolio .intro-heading h1,.portfolio .intro-heading h1 span{font:600 5.25vw/.99 Onest;letter-spacing:-.04em}
+.portfolio .flipbook{margin:18px 0 0 2%;width:86%;height:11vw;transform:perspective(900px) rotateX(9deg) rotateY(-4deg) rotateZ(-1deg);filter:drop-shadow(8px 23px 14px #261c1440)}
+.flipbook:before,.flipbook:after,.portfolio .flipbook-page{top:14%;height:77%;color:#100e0c}
+.flipbook:before{box-shadow:0 3px #fff,0 5px #cbc5bc,0 7px #fff,0 9px #c9c4bb}
+.flipbook:after{transform:translate(9px,24px)}
+.portfolio .flipbook-page{padding:4%;background:linear-gradient(#fffefa,#f2efe9)}
+.portfolio .flipbook-page strong{font:700 4.45vw/1 Onest;letter-spacing:-.055em}
+.flipbook-page strong:is(:first-child){text-wrap:nowrap}
+.portfolio .flipbook-page:has(strong) small{position:absolute;bottom:4%;right:2%;font-size:.75vw}
+.flipbook-rings i{width:.85vw;height:2.2vw;background:linear-gradient(90deg,#888,#fff 35%,#eee 72%,#777);border:0;box-shadow:1px 2px 2px #0008,0 5px 0 -2px #222}
+.portfolio .intro-actions{margin-top:36px}
+.portfolio .intro-actions>*{font-weight:500;border-color:var(--hair);height:44px}
+.portfolio .portrait-stage{align-self:end;height:auto;min-height:0;width:min(48vw,84svh);aspect-ratio:1;max-width:none}
+.portfolio .portrait-frame{transform:none;box-shadow:none;border-radius:0}
+.portfolio .portrait-card-button{left:19%;bottom:16%}
+.portfolio .intro-bottom{height:50px;color:inherit}
+.portfolio .doors-section{padding:calc(76px + 4vh) 0 0;display:flex;flex-direction:column;min-height:100svh;background:linear-gradient(var(--surface),#0001),var(--surface);color:inherit}
+.doors-section>.eyebrow{display:none}
+.portfolio .doors-section h2{font:650 5.1vw/1.05 Onest;letter-spacing:-.045em;margin-bottom:4vh}
+.portfolio .door-scene{flex:1;min-height:360px}
+.portfolio .door-wall{padding:0 9%;justify-content:space-between;gap:0;touch-action:auto}
+.portfolio .door-card{flex:0 0 15.5vw;height:min(94%,35vw);border:0;background:none}
+.portfolio .door-frame{border-radius:10vw 10vw 0 0;padding:11px 7px 0;border:8px ridge #f8f5f1;perspective:900px}
+.portfolio .door-panel{border-radius:10vw 10vw 0 0;background-image:repeating-linear-gradient(90deg,#0002,transparent 3px,#fff1 5px,transparent 6px);box-shadow:inset 0 12px 14px #0004,3px 0 9px #0004}
+.portfolio .door-plaque{left:16%;right:16%;font-size:clamp(8px,.82vw,13px);line-height:1.1;background:linear-gradient(155deg,#b88e42,#f4dfac,#af843e,#f4d89e)}
+.door-knob:before{content:"";position:absolute;right:3px;top:22px;width:10px;height:17px;background:radial-gradient(ellipse,#33210d 23%,#d6ac5f 30%,#875729);border-radius:6px}
+.portfolio .door-info{display:none;background:none;box-shadow:none;left:32%;top:10%;width:45%;padding:4%}
+.portfolio .door-info:is(.side-2,.side-3){left:12%}
+@media(hover:hover) and (min-width:761px){
+.door-scene:has(.door-card:is(:hover,:focus-visible)):not(:has(.door-opening)) .door-info{display:flex}
+.door-wall:has(.door-card:is(:hover,:focus-visible)):not(:has(.door-opening)) .door-card:not(:hover,:focus-visible){opacity:.045}
+.door-info button{pointer-events:none}
+}
+.portfolio .door-floor{height:48px;border-top:16px ridge #f7f5f2;background:linear-gradient(110deg,#eeaf81,#faf8f6 32%)}
+@media(min-width:761px){.door-floor>*{visibility:hidden}}
+.journey{display:grid;grid-template-columns:51% 49%;padding:0 7.2vw;background:radial-gradient(circle at 0 10%,#edac7c99,transparent 22%),radial-gradient(circle at 100% 85%,#85a7d388,transparent 28%),repeating-linear-gradient(45deg,#7e655006 0 1px,transparent 1px 12px),#fcfaf7}
+.journey aside{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;isolation:isolate}
+.dial{position:absolute;width:92%;aspect-ratio:1;z-index:-1;border-radius:50%;background:repeating-conic-gradient(currentColor 0 .3deg,transparent .3deg 6deg);mask:repeating-radial-gradient(circle,black 0 1px,#0003 1px 15px,transparent 15px 32px);opacity:.22;transition:transform 1s}
+.journey h2{font-size:3.7vw;letter-spacing:-.055em;font-weight:650}
+.journey strong{font:700 11vw/1.15 Onest;letter-spacing:.015em;animation:rise .5s both}
+.journey small{font:11px monospace;letter-spacing:.1em}
+.journey aside>div:last-child{margin-top:22px;font-size:12px}
+.journey progress{height:2px;width:155px;margin-left:16px;appearance:none}
+.journey>div{padding:45svh 0 24svh}
+.journey article{position:relative;min-height:36svh;padding:0 0 42px 32px;border-left:1px solid;opacity:.36;transition:opacity .5s}
+.journey article[aria-current=true]{opacity:1}
+.journey article:before{content:"";position:absolute;left:-8px;top:32px;background:#80ae67;width:15px;height:15px;border-radius:50%;box-shadow:0 0 0 7px #88ae6733}
+.journey h3{font-size:clamp(23px,2.3vw,42px);font-weight:600;letter-spacing:-.04em}
+.journey p{font-size:16px}
+.journey li{margin-top:12px;padding-left:16px;max-width:440px}
+.journey li:before{content:"–";margin-left:-16px;margin-right:8px}
+@keyframes rise{from{transform:translateY(22px);opacity:0}}
+
+.portfolio .overlay{z-index:110}
+.portfolio .contact-backdrop{background:#221c194f;backdrop-filter:blur(14px);padding:14px}
+.contact-backdrop>.overlay-close{display:none}
+.portfolio .contact-modal{position:relative;width:min(456px,100%);max-height:94svh;padding:28px;border:0;border-radius:29px;background:var(--paper);color:var(--ink);animation:rise .35s}
+.form-x{position:absolute;right:15px;top:15px;background:#8882;padding:8px;border-radius:50%}
+.contact-modal-head{padding-right:38px}
+.contact-modal .enquiry-title{font-size:25px;font-weight:650;letter-spacing:-.04em;margin-top:6px}
+.contact-modal .progress-track{background:#8884;margin:20px 0}
+.contact-modal .progress-track span{background:currentColor}
+.portfolio .contact-modal :is(.question-panel,.contact-form) h2{font:600 17px Onest;letter-spacing:-.02em}
+.portfolio .contact-modal :is(label,small,p,.eyebrow,.contact-modal-bottom button){color:inherit;font-size:12px}
+.portfolio .choice-list{gap:7px}
+.portfolio .contact-modal .choice-list button{border:1px solid var(--hair);background:#8881;border-radius:13px;padding:0 14px;min-height:43px;font-size:13px;color:inherit;justify-content:start;gap:12px}
+.choice-list button:before{content:"";width:15px;height:15px;border:1px solid;border-radius:50%}
+.choice-list button.selected:before{background:currentColor;box-shadow:inset 0 0 0 3px var(--paper)}
+.choice-list button svg{display:none}
+.portfolio .contact-modal :is(input,textarea){background:#8881;border:1px solid var(--hair);border-radius:10px;color:inherit;font:14px Onest}
+.portfolio .contact-modal :is(.question-next,.button-light){background:var(--ink);color:var(--paper);padding:12px 20px;border-radius:25px;display:flex;gap:12px;margin:20px 0 0 auto;width:max-content}
+.portfolio .category-header>button{position:fixed;bottom:24px;left:24px;z-index:3;background:var(--paper);box-shadow:0 4px 22px #0002}
+.work-nav{position:fixed;top:0;left:0;right:0;background:var(--surface);padding:20px 7vw;display:flex;gap:1.6vw;z-index:2;overflow:auto;white-space:nowrap}
+.category-header .work-nav button{padding:0;border:0;border-radius:0}
+.work-nav [aria-current=true]{text-decoration:underline;text-underline-offset:6px}
+.portfolio .category-view{background:var(--surface);color:inherit}
+.category-header>div>span{display:none}
+.portfolio .category-header h2{font:600 7.8vw/1 Onest;letter-spacing:-.055em}
+.category-project-art .project-art{border:9px solid #191818;transform:perspective(1000px) rotateY(-9deg);transition:transform .6s}
+.category-project:hover .project-art{transform:none}
+.portfolio .category-project{background:var(--paper)}
+.portfolio .category-view :is(p,.door-detail-tags span,.category-project-copy>span){color:inherit}
+.portfolio.night{--ink:#ece8e3;--surface:#1b1919;--paper:#242121;--hair:#ffffff19;color-scheme:dark}
+.portfolio.night :is(.journey,.hire-section,.portfolio-footer,.door-floor){background:#161415;color:var(--ink)}
+.night :is(.door-floor button,.intro-actions .button-quiet,.footer-category-links>*,.hire-bottom p,.hire-section h2,.intro-heading h1 span){color:#e1dad4}
+
+.portfolio.night .door-frame{border-color:#544e49}
+.portfolio .menu-overlay{color:#fff}
+@media(max-width:950px){
+.portfolio-header .site-signature,.portfolio-header .header-time small,.menu-trigger span{display:none}
+.portfolio-header .menu-trigger{order:-1;margin:0;padding:12px 18px;border:1px solid var(--hair);border-radius:14px}
+.portfolio-header .header-time{display:flex;margin-left:auto}
+.portfolio .theme-rope{right:1vw}
+}
+@media(max-width:760px){
+.portfolio .portfolio-header{height:86px;padding:0 5.5vw}
+.portfolio .theme-rope{display:none}
+.portfolio .intro-section{padding:14svh 5.5vw 0}
+.portfolio .intro-main{display:flex;flex-direction:column;align-items:stretch}
+.portfolio .intro-heading{padding:0}
+.portfolio .intro-heading .eyebrow{margin-bottom:32px;font-size:14px}
+.portfolio .intro-heading h1,.portfolio .intro-heading h1 span{font-size:11.4vw}
+.portfolio .flipbook{width:96%;height:23vw;margin:12px 0 0 1%}
+.portfolio .flipbook-page strong{font-size:9vw}
+.flipbook-rings i{width:1.8vw;height:4.5vw}
+.flipbook:after{transform:translate(5px,15px)}
+.portfolio .flipbook-page:has(strong) small{font-size:1.55vw}
+.portfolio .portrait-stage{width:min(105vw,60svh);margin:auto auto 0;align-self:center;flex:none;left:auto;right:auto;position:relative;transform:none}
+.portfolio .intro-actions{margin:29px 0 6px}
+.portfolio .intro-bottom{font-size:8px}
+.intro-bottom span:nth-child(2){display:none}
+.portfolio .doors-section h2{font-size:10vw}
+.portfolio .door-wall{padding:0 22vw;gap:12vw}
+.portfolio .door-card{flex-basis:56vw;height:min(92%,112vw)}
+.portfolio :is(.door-frame,.door-panel){border-radius:30vw 30vw 0 0}
+.portfolio .door-plaque{font-size:11px}
+.portfolio .door-info{display:none}
+.portfolio .door-floor{border-top-width:8px;height:60px}
+.journey{display:block;padding:0 6vw}
+.journey aside{height:43svh;top:0;z-index:1;background:linear-gradient(var(--paper) 88%,transparent);margin:0 -6vw;padding:76px 6vw 8px}
+.dial{width:60%;left:30%}
+.journey h2{font-size:7vw}
+.journey strong{font-size:min(22vw,11svh)}
+.journey>div{padding:10svh 0 18svh}
+.journey article{min-height:44svh;padding-left:20px}
+.portfolio .category-header h2{font-size:10vw}
+.portfolio .category-project{display:flex;flex-direction:column;align-items:stretch;min-height:auto}
+.portfolio .category-project-art{min-height:0;padding:16px}
+.portfolio .category-project-art .project-art{min-height:0;height:260px}
+.work-nav{gap:20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.portfolio *{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+.portfolio .portrait-frame{clip-path:url(#portrait-outline)}
+.portfolio .flipbook-page strong.long-role{font-size:4.1vw}
+.enter-hint{display:none}
+.door-info h3,.category-project-copy h3{font-weight:600}
+.door-info li{display:flex;align-items:center;gap:10px;margin:10px 0}
+.door-info li svg{background:#705958;color:white;padding:3px;border-radius:50%}
+@media(hover:hover){.door-card:hover .enter-hint{display:block;position:absolute;top:73%;left:52%;background:#1f1b1a;color:white;border-radius:24px;font-size:11px;padding:9px 13px;white-space:nowrap}}
+.portfolio .overlay-close{color:white;border-radius:50%;background:#181513;z-index:5}
+.portfolio .ability-modal{width:min(390px,91vw);max-height:none}
+.portfolio .ability-modal .tilt-card-wrap{height:clamp(465px,76svh,590px);animation:unveil 1s ease-out;filter:drop-shadow(12px 20px 26px #0008)}
+.portfolio .ability-modal .tilt-card{filter:none;transform-style:preserve-3d}
+.portfolio .ability-modal .modal-hire{padding:10px 16px;font-size:12px}
+.sparks{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.sparks i{position:absolute;bottom:-12px;width:4px;height:4px;background:#efae56;box-shadow:0 0 10px #ef8533;border-radius:50%;animation:ember 10s linear infinite}
+.sparks i:nth-child(3n){filter:blur(2px);width:8px;height:8px}
+@keyframes ember{from{opacity:0}25%{opacity:.65}to{transform:translate(35px,-105vh);opacity:0}}
+@keyframes unveil{from{opacity:0;transform:perspective(1000px) translateY(45px) rotateY(-70deg) scale(.8)}}
+.mobile-theme{margin-bottom:24px;text-align:left}
+@media(max-width:760px){
+.portfolio .flipbook-page strong.long-role{font-size:8.2vw}
+.portfolio .header-time>span{display:block}
+.portfolio .portrait-stage{align-self:center;margin-inline:0}
+.portfolio .ability-modal .tilt-card-wrap{height:clamp(465px,73svh,590px)}
+}
+@media(max-height:650px){.portfolio .modal-backdrop:has(.ability-modal){overflow:auto;place-items:start center;padding-top:60px}.portfolio .ability-modal .tilt-photo{height:35%}}
+.ability-modal .tilt-back>.eyebrow{margin-top:40px;color:#fff0cf}
+.ability-modal .tilt-back h3{margin-top:32px}
+.ability-modal .card-stack span{font-size:12px}
+.ability-modal .tilt-skill{font-size:11px}
+.portfolio .door-info h3{font-weight:600}
+
+/* Warm paper and studio lighting */
+.portfolio{
+  --surface:#ede9e5;--ink:#1b1819;--hair:#21171217;
+  --secondary:#86817c;--caption:#504b48;
+  --studio:radial-gradient(ellipse at 55% 15%,#f0ede9 0%,transparent 67%),linear-gradient(#eae5df,#ebe6e1 55%,#e5ddda);
+}
+.portfolio.night{
+  --caption:#d7d1cd;--secondary:#8d8784;
+  --studio:radial-gradient(ellipse at 63% 34%,#2b2524aa,transparent 61%),linear-gradient(175deg,#161515,#211e1e 45%,#181616 77%,#100e0f);
+}
+.portfolio .intro-section{background:var(--studio);overflow:hidden}
+.portfolio .portfolio-header{border-bottom:1px solid transparent;transition:height .35s,background .35s;color:var(--caption)}
+.portfolio .portfolio-header:not(.scrolled){background:transparent;backdrop-filter:none}
+.portfolio .portfolio-header.scrolled{height:60px;border-color:var(--hair)}
+.portfolio .portfolio-header .header-nav :is(a,button),.portfolio .header-time{color:var(--caption)}
+.portfolio .header-time{background:#ffffff08;gap:12px}
+.portfolio .header-time b{font-weight:600;letter-spacing:.045em;color:var(--ink)}
+.portfolio .intro-section .intro-heading h1 span{color:var(--secondary)}
+.portfolio .intro-heading .eyebrow,.portfolio .intro-bottom{color:var(--caption)}
+.portfolio .intro-heading .live-dot{width:5px;height:5px;background:var(--secondary);box-shadow:none}
+.portfolio .intro-bottom{margin:0 -6vw;padding:0 6vw;border-color:var(--hair)}
+.portfolio .intro-actions .button-light,.portfolio .hire-section .button-light{background:var(--ink);color:var(--surface);border:none;padding:6px 6px 6px 21px;gap:11px}
+.portfolio .intro-actions .button-light svg{width:32px;height:32px;padding:9px;background:var(--surface);color:var(--ink)}
+.portfolio .intro-actions .button-quiet{color:var(--ink);padding:0 25px}
+.portfolio .intro-actions>*:hover{transform:translateY(-2px);box-shadow:0 8px 16px #0002}
+.portfolio .flipbook{filter:drop-shadow(9px 24px 17px #271a153b)}
+.night .intro-heading .flipbook{filter:drop-shadow(9px 22px 15px #0006)}
+.portfolio .flipbook:after{border:none;background:#0c0a0a;transform:translate(10px,20px)}
+.portfolio .flipbook-rings i{background:transparent;border:2px solid #ddd9d5;box-shadow:1px 0 1px #211b17, inset 1px 0 1px #0007,0 5px 0 -2px #1b1714}
+.portfolio .portrait-stage{filter:drop-shadow(0 0 .7px #41383355)}
+.portfolio.night .portrait-stage{filter:drop-shadow(0 -1px 1.3px #faf3ed44)}
+.portfolio .intro-section .portrait-frame img{filter:grayscale(1) contrast(.95) brightness(1.055)!important}
+.portfolio.night .intro-section .portrait-frame img{filter:grayscale(1) contrast(.98) brightness(1.07)!important}
+.portrait-frame:after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,#73769c24,#27264212);pointer-events:none}
+.night .portrait-frame:after{background:linear-gradient(155deg,#8c90b31a,#54547812 65%,#2625391a)}
+.portfolio .portrait-card-button{border-color:#ffffff40;background:#161314ba;color:#fff;backdrop-filter:blur(9px);transition:transform .3s}
+.portfolio .portrait-card-button:hover{transform:scale(1.08)}
+.portfolio .rope-handle:before{content:"";position:absolute;left:8px;top:-8px;width:9px;height:11px;background:repeating-linear-gradient(#987538,#edc77f 3px)}
+.portfolio.night .theme-rope .rope-track{box-shadow:4px 2px 6px #000b}
+@media(min-width:761px){
+  .portfolio .portrait-stage{width:min(44vw,83svh);aspect-ratio:1;justify-self:center}
+  .portfolio .portrait-stage .portrait-frame img{object-fit:fill}
+  .portfolio .intro-heading h1,.portfolio .intro-heading h1 span{letter-spacing:-.031em}
+  .portfolio .flipbook{width:87.5%;margin-left:1%}
+  .portfolio .doors-section h2{font-size:5.25vw;letter-spacing:-.028em}
+  .portfolio .theme-rope{right:3.5vw}
+  .journey aside{padding-top:48px}
+}
+.portfolio.night .doors-section{background:linear-gradient(#282323,#211e1e 50%,#1e1b1b)}
+.portfolio.night .door-frame{background:#171515;border-color:#423c3b;box-shadow:0 -1px 1px #ffffff70,3px 7px 17px #000b,inset 2px 0 14px #000}
+.portfolio.night .door-floor{border-color:#352f2f;background:linear-gradient(105deg,#281e1a,#151314 40%)}
+.night .door-info li svg,.night .door-panel .enter-hint{background:#e7d9d7;color:#241f1f}
+.portfolio.night .journey{
+ background:radial-gradient(circle,#ffffff06 1.4px,transparent 1.8px) 0 0/23px 23px,
+ radial-gradient(ellipse at 20% 40%,#542f1ebf,transparent 37%),
+ radial-gradient(ellipse at 88% 80%,#24314bd9,transparent 32%),#171515;
+ background-attachment:fixed;
+}
+.journey .dial{border:1px solid #8886;background:repeating-radial-gradient(circle,transparent 0 30px,currentColor 31px,transparent 32px),repeating-conic-gradient(currentColor 0 .3deg,transparent .3deg 6deg)}
+.journey article{border-color:#8886}
+.journey article ul,.journey article p{color:var(--caption)}
+.portfolio.night .contact-backdrop{background:#0008}
+.portfolio.night .contact-modal{border:1px solid var(--hair)}
+.portfolio .contact-modal :is(.contact-modal-head>span,.contact-modal-bottom>span,.question-panel p){color:var(--caption)}
+.portfolio.night .hire-section{background:var(--studio)}
+.portfolio.night .hire-section :is(.eyebrow,p,h2 em){color:var(--caption)}
+.portfolio .category-view .category-actions a{color:var(--surface);background:var(--ink)}
+.portfolio .experience-loader{background:radial-gradient(ellipse at 50% 0,#2c2625,transparent 44%),radial-gradient(ellipse at 0 75%,#362015,transparent 24%),radial-gradient(ellipse at 100% 72%,#292626,transparent 24%),#0d0c0d;color:#ebe6e1;padding:3.4vw;animation-delay:2.15s}
+.portfolio .loader-top{font:400 12px Onest;letter-spacing:0}
+.portfolio .loader-center{margin:auto 0 0;gap:10px}
+.portfolio .loader-center strong{font:750 clamp(88px,8.3vw,160px)/.86 Onest;letter-spacing:-.04em}
+.portfolio .loader-center span{font:10px monospace;letter-spacing:.12em}
+.portfolio .loader-track{position:absolute;bottom:7%;right:3.4vw;width:16vw;background:#ffffff22}
+.portfolio .loader-track i{background:#e8dbcb}
+@media(max-width:760px){
+ .portfolio .portrait-stage{width:99vw}
+ .portfolio .flipbook-rings i{border-width:1px}
+ .portfolio .flipbook:after{transform:translate(6px,15px)}
+ .portfolio .loader-top span:last-child{display:none}
+ .portfolio .experience-loader{padding:7vw}
+ .portfolio .loader-track{width:33vw;right:7vw}
+ .portfolio.night .journey aside{background:linear-gradient(#201a18 85%,transparent)}
+}
+
+.journey progress::-webkit-progress-bar{background:#8885}
+.journey progress::-webkit-progress-value{background:var(--ink);transition:width .4s}
+.journey progress::-moz-progress-bar{background:var(--ink)}
+.portfolio .portfolio-header.scrolled{background:color-mix(in srgb,var(--surface) 94%,transparent)}
+.portfolio .portrait-stage .portrait-card-button{bottom:16%;left:20%}
+.portfolio .intro-actions .button-light{transition:transform .25s,box-shadow .25s}
+.portfolio .doors-section .door-frame{border-style:solid}
+.portfolio .doors-section .door-panel{background-image:repeating-linear-gradient(90deg,#0003,transparent 3px,#fff1 5px,transparent 6px)}
+@media(min-width:761px){
+.portfolio .intro-section .intro-main{min-height:calc(100svh - 126px)}
+.portfolio .intro-section .intro-heading{padding-bottom:23px}
+.portfolio .intro-section .portrait-stage{height:min(44vw,83svh,calc(100svh - 126px));width:auto;max-width:47vw}
+}
