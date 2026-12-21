@@ -57,6 +57,7 @@
 html.light-theme{--night:#eeeae4;--panel:#e7e2da;--paper:#1a1c18;--muted:#5e625a;--lime:#57762e;--line:#c8c6be}
 html.light-theme .portfolio{background:#eeeae4;color:#1a1c18;transition:background .6s,color .6s}
 html.light-theme .intro-section,html.light-theme .projects-section,html.light-theme .story-invitation,html.light-theme .stack-section,html.light-theme .doors-section,html.light-theme .hire-section,html.light-theme .portfolio-footer{filter:invert(.87) hue-rotate(145deg);transition:filter .6s}
+html.light-theme .portfolio .intro-section{filter:none}
 html.light-theme img{filter:invert(1) hue-rotate(180deg)}
 html.light-theme .my-story-page{filter:invert(.87) hue-rotate(145deg);transition:filter .6s}
 html.light-theme .my-story-page img{filter:invert(1) hue-rotate(180deg)}

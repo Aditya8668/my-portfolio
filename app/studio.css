@@ -8,12 +8,26 @@ html:not(.light-theme) .portfolio,.portfolio{filter:none;overflow:clip;font-fami
 .portfolio-header .header-nav .header-social-link{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--hair);border-radius:50%;background:color-mix(in srgb,var(--surface) 70%,transparent);color:var(--caption);transition:color .2s,border-color .2s,background .2s,transform .2s}
 .portfolio-header .header-nav .header-social-link:hover{color:var(--ink);border-color:var(--ink);background:var(--surface);transform:translateY(-2px)}
 .portfolio-header .header-nav .linkedin-mark{display:grid;place-items:center;width:16px;height:16px;border-radius:2px;background:#0a66c2;color:#fff;font:bold 11px/1 Arial,sans-serif;letter-spacing:-.06em;opacity:1}
+.portfolio .hire-section{padding:clamp(76px,9vw,124px) 12vw}
+.portfolio .hire-section .eyebrow{margin-bottom:30px}
+.portfolio .hire-section h2{max-width:1020px;font-size:clamp(50px,7.1vw,92px);line-height:.96;letter-spacing:-.065em;margin:0 0 44px}
+.portfolio .hire-bottom{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:clamp(30px,7vw,105px);max-width:none}
+.portfolio .hire-bottom p{max-width:530px;font-size:14px;line-height:1.75}
+.portfolio .hire-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding-bottom:2px}
+.portfolio .hire-actions{position:relative;z-index:2;pointer-events:auto}
+.portfolio .hire-actions button{cursor:pointer}
+.portfolio .hire-star{pointer-events:none}
+.portfolio .hire-actions .button-quiet{display:inline-flex;align-items:center;gap:8px;color:var(--ink);font-size:12px;white-space:nowrap}
+@media(max-width:760px){.portfolio .hire-section{padding:74px 25px}.portfolio .hire-section .eyebrow{margin-bottom:24px}.portfolio .hire-section h2{font-size:clamp(44px,9vw,66px);line-height:1;margin-bottom:28px}.portfolio .hire-bottom{grid-template-columns:1fr;gap:22px}.portfolio .hire-bottom p{font-size:13px;max-width:520px}.portfolio .hire-actions{gap:16px}}
 .portfolio-header .header-time{border-radius:13px;background:transparent}
 .portfolio-header .header-time :is(span,b,small){font-size:12px}
-.portfolio .theme-rope{position:fixed;right:4.6vw;top:0;display:block;transform-origin:top;animation:swing 7s ease-in-out infinite}
+.portfolio .theme-rope{position:fixed;right:4.6vw;top:0;display:block;transform-origin:top;animation:swing 7s ease-in-out infinite;transition:filter .25s ease}
+.portfolio .theme-rope:not(.is-pulled):hover{animation:rope-hover .85s ease-in-out infinite alternate;filter:brightness(1.16)}
 .portfolio .theme-rope.is-pulled{animation:pull .65s}
 @keyframes swing{50%{transform:rotate(-2deg)}}
-@keyframes pull{35%{transform:translateY(30px)}}
+@keyframes rope-hover{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+@keyframes pull{0%,100%{transform:rotate(0)}35%{transform:translateY(31px) rotate(3deg)}68%{transform:translateY(19px) rotate(-1.5deg)}}
+@media(prefers-reduced-motion:reduce){.portfolio .theme-rope,.portfolio .theme-rope:not(.is-pulled):hover{animation:none}}
 .portfolio .theme-rope .rope-track{position:absolute;top:-45px;left:11px;width:5px;background:repeating-linear-gradient(140deg,#988567,#f2e9d7 2px,#ad9979 3px);box-shadow:5px 2px 5px #0003}
 .rope-track i{display:none}
 .portfolio .theme-rope .rope-handle{position:absolute;inset:auto auto 0 1px;height:39px;border-radius:55% 55% 45% 45% / 70% 70% 30% 30%;background:linear-gradient(80deg,#30180c,#965b34 28%,#432212 67%,#75452c);box-shadow:5px 8px 6px #0004}
@@ -216,7 +230,9 @@ html:not(.light-theme) .portfolio,.portfolio{filter:none;overflow:clip;font-fami
 .portfolio .portrait-stage{filter:drop-shadow(0 0 .7px #41383355)}
 .portfolio.night .portrait-stage{filter:drop-shadow(0 -1px 1.3px #faf3ed44)}
 .portfolio .intro-section .portrait-frame img{filter:grayscale(1) contrast(.95) brightness(1.055)!important}
-.portfolio.night .intro-section .portrait-frame img{filter:grayscale(1) contrast(.98) brightness(1.07)!important}
+.portfolio.night .intro-section .portrait-frame img{filter:grayscale(1) contrast(.98) brightness(1.1)!important}
+.portfolio .intro-section .portrait-frame .portrait-colour-reveal{z-index:2;opacity:0;filter:none!important;transition:opacity .45s ease}
+.portfolio .portrait-frame.is-revealing .portrait-colour-reveal{opacity:1}
 .portrait-frame:after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,#73769c24,#27264212);pointer-events:none}
 .night .portrait-frame:after{background:linear-gradient(155deg,#8c90b31a,#54547812 65%,#2625391a)}
 .portfolio .portrait-card-button{border-color:#ffffff40;background:#161314ba;color:#fff;backdrop-filter:blur(9px);transition:transform .3s}
